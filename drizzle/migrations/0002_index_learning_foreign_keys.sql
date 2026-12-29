@@ -1,0 +1,2 @@
+create index course_assignments_assigned_by_idx on public.course_assignments(assigned_by);
+create index enrollments_last_lesson_idx on public.enrollments(last_lesson_id);

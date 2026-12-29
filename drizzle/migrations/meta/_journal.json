@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797420843409,
+      "tag": "0000_create_public_academy_catalogue",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797420923376,
+      "tag": "0001_create_learner_accounts_and_activity",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797420959724,
+      "tag": "0002_index_learning_foreign_keys",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1797421072260,
+      "tag": "0003_automate_course_completion_credentials",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1797504330752,
+      "tag": "0004_add_cohorts_and_admin_role_visibility",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1797579474232,
+      "tag": "0005_scope_profile_and_community_reads",
+      "breakpoints": true
+    }
+  ]
+}
