@@ -10,7 +10,7 @@ export default defineConfig({
     tanstackStart({ server: { entry: "server" } }),
     react(),
     tailwindcss(),
-    nitro({ preset: "node-server" }),
+    nitro({ preset: process.env.VERCEL ? "vercel" : "node-server" }),
   ],
   resolve: { tsconfigPaths: true },
 });
